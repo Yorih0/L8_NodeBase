@@ -1,0 +1,27 @@
+{
+  "name": "l8_nodebase",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "node -r dotenv/config index.js dotenv_config_path=.env.production",
+    "start": "node -r dotenv/config index.js dotenv_config_path=.env.development",
+    "deploy": "node -r dotenv/config index.js dotenv_config_path=.env.domain"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Yorih0/L8_NodeBase.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Yorih0/L8_NodeBase/issues"
+  },
+  "homepage": "https://github.com/Yorih0/L8_NodeBase#readme",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "dotenv": "^17.2.3",
+    "nodemon": "^3.1.11"
+  }
+}
